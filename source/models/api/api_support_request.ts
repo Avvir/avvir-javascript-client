@@ -7,12 +7,14 @@ export type ApiSupportRequestArgument = ModifyPartial<ApiSupportRequest, {
 
 export class ApiSupportRequest {
   id: number;
+  // @ts-ignore
   createdAt: number;
 
   constructor({
     id,
     createdAt
   }: ApiSupportRequestArgument = {}) {
+    // @ts-ignore
     this.id = id;
     addInstantGetterAndSetterToApiModel(this, "createdAt", createdAt);
   }

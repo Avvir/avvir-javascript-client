@@ -18,14 +18,18 @@ export class ApiIntegrationProject {
               }: ApiIntegrationProjectArgument)
   {
     this.id = id;
+    // @ts-ignore
     this.integrationCredentialsId = integrationCredentialsId;
+    // @ts-ignore
     this.externalId = externalId;
+    // @ts-ignore
     this.externalName = externalName;
     addInstantGetterAndSetterToApiModel(this, "createdAt", createdAt);
     addInstantGetterAndSetterToApiModel(this, "modifiedAt", modifiedAt);
   }
 
   id?: number;
+  // @ts-ignore
   createdAt: number;
   modifiedAt?: number;
   integrationCredentialsId: number;

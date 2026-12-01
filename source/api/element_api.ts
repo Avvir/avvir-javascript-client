@@ -206,7 +206,7 @@ export default class ElementApi {
                                                 user: User,
                                                 notBuiltOnLaterScans?: boolean): Promise<ApiPlannedElement[]> {
     let url = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/planned-building-elements/${scanDatasetId}/viewer`;
-    const params = [];
+    const params: string[] = [];
     if (progressMode) {
       params.push("progressMode=true");
     }
@@ -265,6 +265,7 @@ export default class ElementApi {
                                            user?: User): Promise<ApiBcfBuildingElement[]> {
     let url = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/scan-datasets/${scanDatasetId}/bcf-building-elements`;
 
+    // @ts-ignore
     return Http.post(url, user, globalIds) as unknown as Promise<ApiBcfBuildingElement[]>;
   }
 

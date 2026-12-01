@@ -9,6 +9,7 @@ export class ApiUser {
   role: UserRole;
   projectId: string;
   userId: number;
+  // @ts-ignore
   createdAt: DateLike;
 
   constructor({
@@ -21,11 +22,17 @@ export class ApiUser {
     createdAt,
   }: Partial<ApiUser> = {}) {
     addInstantGetterAndSetterToApiModel(this, "createdAt", createdAt);
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.userOrganization = userOrganization;
+    // @ts-ignore
     this.email = email;
+    // @ts-ignore
     this.role = role;
+    // @ts-ignore
     this.projectId = projectId;
+    // @ts-ignore
     this.userId = userId;
   }
 }

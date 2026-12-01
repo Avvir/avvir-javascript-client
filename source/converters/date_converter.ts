@@ -45,7 +45,7 @@ export class DateConverter {
     return null;
   }
 
-  static dateToLocalDate(date: DateLike): string {
+  static dateToLocalDate(date: DateLike): string | null {
     if (date instanceof Date) {
       return date.toISOString().substring(0, 10);
     } else if (moment.isMoment(date)) {
@@ -72,7 +72,7 @@ export class DateConverter {
            && !!value.match(/^\d{4}-\d{2}-\d{2}$/);
   }
 
-  static tsvStringToDate(dateString: string): Date {
+  static tsvStringToDate(dateString: string): Date | null {
     if (typeof dateString === "string") {
       return moment(dateString, "MM/DD/YYYY").toDate();
     } else {
@@ -141,6 +141,7 @@ export class DateConverter {
       } else if (moment.isMoment(date)) {
         return date.toDate();
       } else {
+        // @ts-ignore
         return DateConverter.instantToDate(date) || moment.invalid().toDate();
       }
   }

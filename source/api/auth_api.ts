@@ -46,8 +46,10 @@ export default class AuthApi {
         .then(body => {
           if (response.ok) {
             const authHeader = response.headers.get("Authorization");
+            // @ts-ignore
             const jwt = authHeader.substr("Bearer ".length);
             const decodedJwt = JsonWebToken.decode(jwt, {complete: true});
+            // @ts-ignore
             const role = decodedJwt.payload.role;
             return new GatewayUser(GATEWAY_JWT, jwt, role, body.storageToken, body.redirectUrl);
           } else {

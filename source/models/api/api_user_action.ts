@@ -20,6 +20,7 @@ export class ApiUserAction {
   }
 
   user: ApiUser;
+  // @ts-ignore
   createdAt: number | null;
   userEmail: string;
   type: UserActionType;

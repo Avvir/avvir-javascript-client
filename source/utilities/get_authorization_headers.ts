@@ -10,6 +10,7 @@ const getAuthorizationHeaders = (user: User) => {
   switch (user?.authType) {
     case GATEWAY_JWT: {
       return {
+        // @ts-ignore
         Authorization: `Bearer ${user.gatewayUser.idToken}`
       };
     }

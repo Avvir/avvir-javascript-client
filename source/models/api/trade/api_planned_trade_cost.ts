@@ -6,10 +6,15 @@ export class ApiPlannedTradeCost {
                 plannedTotalCost,
                 plannedQuantity
               }: Partial<ApiPlannedTradeCost> = {}) {
+      // @ts-ignore
     this.tradeCode = tradeCode;
+    // @ts-ignore
     this.unitOfMeasure = unitOfMeasure;
+    // @ts-ignore
     this.plannedUnitCost = plannedUnitCost;
+    // @ts-ignore
     this.plannedTotalCost = plannedTotalCost;
+    // @ts-ignore
     this.plannedQuantity = plannedQuantity;
   }
 

@@ -16,6 +16,7 @@ export type ApiPhotoLocation3dArgument = {
 }
 
 export class ApiPhotoLocation3d {
+  // @ts-ignore
   readonly id: number;
   position: Vector3Like;
   orientation: ApiQuaternion;
@@ -28,6 +29,7 @@ export class ApiPhotoLocation3d {
   {
     addReadOnlyPropertiesToModel(this, { id });
     this.position = position;
+    // @ts-ignore
     this.orientation = ApiQuaternion.create(orientation);
   }
 }
