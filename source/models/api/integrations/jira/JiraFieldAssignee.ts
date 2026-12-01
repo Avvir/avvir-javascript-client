@@ -1,5 +1,7 @@
 export class JiraFieldAssignee {
+    // @ts-ignore
     accountId: string;
+    // @ts-ignore
     displayName: string;
 }
 

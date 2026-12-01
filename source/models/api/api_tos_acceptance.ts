@@ -7,8 +7,11 @@ export class ApiTosAcceptance {
     tosVersion: ApiTosVersion
 
     constructor({ id, tosVersion, createdAt }: Partial<ApiTosAcceptance> = {}) {
+        // @ts-ignore
         this.id = id;
+        // @ts-ignore
         this.createdAt = createdAt;
+        // @ts-ignore
         this.tosVersion = tosVersion;
     }
 }

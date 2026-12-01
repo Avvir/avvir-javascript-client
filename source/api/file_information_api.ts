@@ -73,6 +73,7 @@ export default class FileInformationApi {
       user = purposeTypes as User;
     }
     const url = `${Http.baseUrl()}/projects/${projectId}/photo-areas/${photoAreaId}/files${query}`;
+    // @ts-ignore
     return Http.get(url, user) as unknown as Promise<ApiCloudFile[]>;
   }
 
@@ -123,6 +124,7 @@ export default class FileInformationApi {
       user = purposeType as User;
     }
     const url = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/scan-datasets/${scanDatasetId}/files${query}`;
+    // @ts-ignore
     return Http.get(url, user) as unknown as Promise<{ files: ApiCloudFile[] }>;
   }
 

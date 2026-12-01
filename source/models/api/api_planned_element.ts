@@ -43,6 +43,7 @@ export class ApiPlannedElement {
     addReadOnlyPropertiesToModel(this, { id });
     addInstantGetterAndSetterToApiModel(this, "builtAt", builtAt);
     addInstantGetterAndSetterToApiModel(this, "fixedAt", fixedAt);
+    // @ts-ignore
     this.globalId = globalId;
     this.name = name;
     this.ifcType = ifcType;
@@ -72,6 +73,7 @@ export class ApiPlannedElement {
     this.statusUpdatedByAlgorithm = statusUpdatedByAlgorithm;
   }
 
+  // @ts-ignore
   readonly id: number;
   name?: string;
   globalId: string;

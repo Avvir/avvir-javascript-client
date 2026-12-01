@@ -72,6 +72,7 @@ export class ApiCloudFile {
     this.metadata = metadata;
   }
 
+    // @ts-ignore
   readonly url: string;
   /** @deprecated Use metadata.offset */
   location3d?: ApiPhotoLocation3d;

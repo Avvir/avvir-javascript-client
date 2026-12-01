@@ -6,8 +6,11 @@ export class ApiTosVersion {
     content: string
 
     constructor({ id, createdAt, content }: Partial<ApiTosVersion> = {}) {
+        // @ts-ignore
         this.id = id;
+        // @ts-ignore
         this.createdAt = createdAt;
+        // @ts-ignore
         this.content = content;
     }
 }

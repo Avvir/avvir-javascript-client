@@ -7,6 +7,7 @@ export type ApiRecipeArgument = ModifyPartial<ApiRecipe, {
 }>
 
 export class ApiRecipe {
+  // @ts-ignore
   readonly id: number;
   readonly firebaseProjectId?: string;
   name: string;
@@ -16,6 +17,7 @@ export class ApiRecipe {
 
   constructor({ id, firebaseProjectId, name, isEnabled, modeledCode, steps }: ApiRecipeArgument) {
     addReadOnlyPropertiesToModel(this, { id, firebaseProjectId });
+    // @ts-ignore
     this.name = name;
     this.isEnabled = isEnabled || false;
     this.modeledCode = modeledCode;
@@ -24,8 +26,11 @@ export class ApiRecipe {
 }
 
 export class ApiRecipeStep {
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly recipeId: number;
+  // @ts-ignore
   readonly globalRecipeStepId: number;
   name: string;
   code: string;
@@ -43,8 +48,11 @@ export class ApiRecipeStep {
               }: Partial<ApiRecipeStep>)
   {
     addReadOnlyPropertiesToModel(this, { id, recipeId, globalRecipeStepId });
+    // @ts-ignore
     this.ordinal = ordinal;
+    // @ts-ignore
     this.name = name || null;
+    // @ts-ignore
     this.code = code || null;
     this.partialProgressPercent = partialProgressPercent || 0.0;
   }

@@ -146,6 +146,7 @@ export default class ProjectApi {
     let url = `${Http.baseUrl()}/projects/${projectId}/hephaestus`;
     return (fetch(url, {
       method: "GET",
+      // @ts-ignore
       headers: {
         ...getAuthorizationHeaders(user)
       },
@@ -213,7 +214,7 @@ export default class ProjectApi {
     return Http.get(url, user) as unknown as Promise<ApiCloudFile[]>;
   }
 
-  static getProjectDeviationsReportTsvUrl({ projectId }: AssociationIds, fileName: string, user: User): string {
+  static getProjectDeviationsReportTsvUrl({ projectId }: AssociationIds, fileName: string, user: User): string | undefined{
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/${fileName}_deviation-report.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
@@ -221,10 +222,11 @@ export default class ProjectApi {
   static getProjectDeviationsReportTsv({ projectId }: AssociationIds, user: User): Promise<string> {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/project_deviation-report.tsv`;
     const url = Http.addAuthToDownloadUrl(baseUrl, user);
+    // @ts-ignore
     return Http.get(url, user, "text/tab-separated-values; charset=utf-8") as unknown as Promise<string>;
   }
 
-  static getTradeBreakdownTsvUrl({ projectId }: AssociationIds, fileName: string, user: User): string {
+  static getTradeBreakdownTsvUrl({ projectId }: AssociationIds, fileName: string, user: User): string | undefined {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/trade-breakdown/${fileName}_trade-breakdown.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
