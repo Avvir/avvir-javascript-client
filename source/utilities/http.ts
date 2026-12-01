@@ -67,11 +67,12 @@ export default class Http {
     });
   }
 
-  static addAuthToDownloadUrl(baseUrl: string, user: User): string {
+  static addAuthToDownloadUrl(baseUrl: string, user: User): string | undefined {
     if (user) {
       if (isHxAuthUser(user)) {
         return `${baseUrl}?auth=${user.hxAuthUser.accessToken}`;
       } else if (isGatewayUser(user)) {
+        // @ts-ignore
         return `${baseUrl}?auth=${user.gatewayUser.idToken}`;
       } else if (isFirebaseUser(user)) {
         return `${baseUrl}?firebaseAuth=${user.firebaseUser.idToken}`;

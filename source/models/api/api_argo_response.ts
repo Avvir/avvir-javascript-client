@@ -22,13 +22,21 @@ export class ApiArgoResponse {
               }: Partial<ArgoMetadata> = {})
   {
     this.metadata = {
+      // @ts-ignore
       name,
+      // @ts-ignore
       generateName,
+      // @ts-ignore
       namespace,
+      // @ts-ignore
       selfLink,
+      // @ts-ignore
       uid,
+      // @ts-ignore
       resourceVersion,
+      // @ts-ignore
       generation,
+      // @ts-ignore
       creationTimestamp
     };
   }

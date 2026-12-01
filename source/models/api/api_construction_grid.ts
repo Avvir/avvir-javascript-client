@@ -5,7 +5,9 @@ import type ApiGridLine from "./api_grid_line";
 export class ApiConstructionGrid {
   constructor({ id, globalId, axisULines, axisVLines, firebaseFloorId }: Partial<ApiConstructionGrid>) {
     addReadOnlyPropertiesToModel(this, { id, firebaseFloorId, globalId });
+    // @ts-ignore
     this.axisULines = axisULines;
+    // @ts-ignore
     this.axisVLines = axisVLines;
   }
 

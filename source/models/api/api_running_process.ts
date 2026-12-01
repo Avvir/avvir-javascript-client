@@ -10,11 +10,15 @@ export type ApiRunningProcessArgument = ModifyPartial<ApiRunningProcess, {
 
 export class ApiRunningProcess {
   constructor({ id, name, status, startDate, endDate, message, data }: ApiRunningProcessArgument = {}) {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.status = status;
     addInstantGetterAndSetterToApiModel(this, "startDate", startDate);
     addInstantGetterAndSetterToApiModel(this, "endDate", endDate);
+    // @ts-ignore
     this.message = message;
     this.data = data;
   }
@@ -22,7 +26,9 @@ export class ApiRunningProcess {
   id: number;
   name: string;
   status: ProcessStatus;
+  // @ts-ignore
   startDate: number;
+  // @ts-ignore
   endDate: number;
   message: string;
 

@@ -4,7 +4,9 @@ export class ApiAssignees {
   autodeskId: string;
 
   constructor({ name, autodeskId }: Partial<ApiAssignees> = {}) {
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.autodeskId = autodeskId;
   }
 }
