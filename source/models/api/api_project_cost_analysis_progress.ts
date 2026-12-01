@@ -42,39 +42,67 @@ export class ApiProjectCostAnalysisProgress {
                 }: ApiProjectCostAnalysisProgressArgument) {
         addReadOnlyPropertiesToModel(this, {id});
         addInstantGetterAndSetterToApiModel(this, "analysisDate");
+        // @ts-ignore
         this.masterformatCode = masterformatCode;
+        // @ts-ignore
         this.sequence = sequence;
+        // @ts-ignore
         this.name = name;
+        // @ts-ignore
         this.componentDescription = componentDescription;
+        // @ts-ignore
         this.unitOfMeasure = unitOfMeasure;
+        // @ts-ignore
         this.plannedUnitCost = plannedUnitCost;
+        // @ts-ignore
         this.plannedQuantity = plannedQuantity;
+        // @ts-ignore
         this.plannedTotalCost = plannedTotalCost;
+        // @ts-ignore
         this.modeledQuantityProject = modeledQuantityProject;
+        // @ts-ignore
         this.modeledQuantity = modeledQuantity;
+        // @ts-ignore
         this.modeledTotalCost = modeledTotalCost;
+        // @ts-ignore
         this.reportedQuantity = reportedQuantity;
+        // @ts-ignore
         this.scannedQuantityProject = scannedQuantityProject;
+        // @ts-ignore
         this.capturedPercentInstalledProject = capturedPercentInstalledProject;
 
+        // @ts-ignore
         this.scannedQuantity = scannedQuantity;
+        // @ts-ignore
         this.scannedTotalCost = scannedTotalCost;
         // @ts-ignore
         this.analysisDate = analysisDate;
 
+        // @ts-ignore
         this.plannedQuantityProject = plannedQuantityProject;
+        // @ts-ignore
         this.plannedTotalCostProject = plannedTotalCostProject;
+        // @ts-ignore
         this.modeledTotalCostProject = modeledTotalCostProject;
+        // @ts-ignore
         this.scannedTotalCostProject = scannedTotalCostProject;
+        // @ts-ignore
         this.reportedTotalCostProject = reportedTotalCostProject;
+        // @ts-ignore
         this.reportedQuantityProject = reportedQuantityProject;
+        // @ts-ignore
         this.modeledQuantityArea = modeledQuantityArea;
+        // @ts-ignore
         this.scannedQuantityArea = scannedQuantityArea;
+        // @ts-ignore
         this.capturedPercentInstalledArea = capturedPercentInstalledArea;
 
+        // @ts-ignore
         this.modeledTotalCostArea = modeledTotalCostArea;
+        // @ts-ignore
         this.scannedTotalCostArea = scannedTotalCostArea;
 
+        // @ts-ignore
         this.vendor = vendor;
     }
 

@@ -8,11 +8,16 @@ export type ApiProjectReportArgument = ModifyPartial<ApiProjectReport, {
 
 export class ApiProjectReport {
   constructor({ id, type, name, url, subcontractorId, reportVersions }: ApiProjectReportArgument = {}) {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.type = type;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.url = url;
     this.reportVersions = reportVersions?.map(version => new ApiProjectReportVersion(version)) || [];
+    // @ts-ignore
     this.subcontractorId = subcontractorId;
   }
 

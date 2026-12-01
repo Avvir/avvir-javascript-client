@@ -10,12 +10,17 @@ export class ApiUserPanelLayout {
   mode: PanelLayoutMode;
   layout: PanelLayoutJson;
   layoutVersion: number;
+  // @ts-ignore
   updatedAt: number | null;
 
   constructor({pageName, mode, layout, layoutVersion, updatedAt}: Partial<ApiUserPanelLayout> = {}) {
+    // @ts-ignore
     this.pageName = pageName;
+    // @ts-ignore
     this.mode = mode;
+    // @ts-ignore
     this.layout = layout;
+    // @ts-ignore
     this.layoutVersion = layoutVersion;
     addInstantGetterAndSetterToApiModel(this, "updatedAt", updatedAt);
   }

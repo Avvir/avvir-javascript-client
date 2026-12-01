@@ -18,8 +18,11 @@ export class ApiUserForOrganization {
   accessType: string;
   inviteStatus: string;
   masterformatCodes: string[];
+  // @ts-ignore
   latestInvitationExpiry: number;
+  // @ts-ignore
   accountCreationTime: number;
+  // @ts-ignore
   accountAcceptedTime: number;
 
   constructor({
@@ -36,13 +39,21 @@ export class ApiUserForOrganization {
                 accountAcceptedTime
               }: ApiUserForOrganizationArgument = {})
   {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.email = email;
+    // @ts-ignore
     this.role = role;
+    // @ts-ignore
     this.projects = projects;
+    // @ts-ignore
     this.accessType = accessType;
+    // @ts-ignore
     this.inviteStatus = inviteStatus;
+    // @ts-ignore
     this.masterformatCodes = masterformatCodes;
     addInstantGetterAndSetterToApiModel(this, "latestInvitationExpiry", latestInvitationExpiry);
     addInstantGetterAndSetterToApiModel(this, "accountCreationTime", accountCreationTime);

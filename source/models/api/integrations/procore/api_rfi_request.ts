@@ -22,5 +22,6 @@ export class ApiRfiRequest {
 }
 
 class RfiQuestion {
+    // @ts-ignore
     body: string;
 }

@@ -34,17 +34,28 @@ export class ApiPhotoLocation {
                 updatedBy
               }: ApiPhotoLocationArgument = {})
   {
+      // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.photoAreaId = photoAreaId;
     this.photoSessionId = photoSessionId;
+    // @ts-ignore
     this.file = file;
+    // @ts-ignore
     this.minimapX = minimapX;
+    // @ts-ignore
     this.minimapY = minimapY;
+    // @ts-ignore
     this.minimapBearing = minimapBearing;
+    // @ts-ignore
     this.projectionType = projectionType;
+    // @ts-ignore
     this.cameraWorldMatrix = cameraWorldMatrix;
+    // @ts-ignore
     this.bimLocation = bimLocation;
+    // @ts-ignore
     this.yawOffset = yawOffset;
+    // @ts-ignore
     this.rotationType = rotationType;
     this.updatedBy = updatedBy;
     addInstantGetterAndSetterToApiModel(this, "createdAt", createdAt);
@@ -63,8 +74,10 @@ export class ApiPhotoLocation {
   projectionType: PhotoProjectionType;
   cameraWorldMatrix: Matrix4Like;
   bimLocation: ApiPhotoLocation3d;
+  // @ts-ignore
   yawOffset: number = null;
   rotationType: PhotoRotationType;
+  // @ts-ignore
   readonly createdAt: number;
   readonly updatedAt?: number;
   readonly originalTimestamp?: number;

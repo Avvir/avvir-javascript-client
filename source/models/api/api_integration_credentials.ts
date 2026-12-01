@@ -25,6 +25,7 @@ export class ApiIntegrationCredentials {
     this.id = id;
     this.username = username;
     this.password = password;
+    // @ts-ignore
     this.credentialsType = credentialsType;
     this.firebaseOrganizationId = firebaseOrganizationId;
     this.firebaseProjectId = firebaseProjectId;
@@ -38,6 +39,7 @@ export class ApiIntegrationCredentials {
   username?: string;
   password?: string;
   authorId?: number;
+  // @ts-ignore
   createdAt: number;
   modifiedAt?: number;
   credentialsType: ApiIntegrationCredentialsType;

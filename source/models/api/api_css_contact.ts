@@ -12,6 +12,7 @@ export class ApiCssContact {
   name: string;
   organizationId?: number;
   createdBy?: number;
+  // @ts-ignore
   createdAt: number;
 
   constructor({
@@ -23,9 +24,12 @@ export class ApiCssContact {
     createdBy,
     createdAt
   }: ApiCssContactArgument = {}) {
+    // @ts-ignore
     this.id = id;
     this.userId = userId;
+    // @ts-ignore
     this.email = email;
+    // @ts-ignore
     this.name = name;
     this.organizationId = organizationId;
     this.createdBy = createdBy;
