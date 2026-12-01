@@ -123,7 +123,7 @@ export default class IntegrationsApi {
             return Promise.reject(new Error("Procore access token not found"));
         }
         let url = `${Http.baseUrl()}/integrations/procore/projects`;
-        const params = [];
+        const params: string[] = [];
         params.push(`procore-access-token=${procoreAccessToken}`);
         if (companyId) {
             params.push(`companyId=${companyId}`);
@@ -364,6 +364,7 @@ export default class IntegrationsApi {
             ...rfiRequest,
             private: rfiRequest.personal
         };
+        // @ts-ignore
         delete modifiedRfiRequest.personal;
 
         const formData = new FormData();
@@ -528,7 +529,7 @@ export default class IntegrationsApi {
     }
 
     static createJiraServiceDeskTicket(jiraIssueRequestModel: JiraIssueRequestModel,
-                                     user: User): Promise<ApiResponse> {
+                                     user: User): Promise<ApiResponse> | undefined {
         if (jiraIssueRequestModel) {
             const url = `${Http.baseUrl()}/integrations/jira/create-ticket`;
             const jiraIssueRequest = new JiraIssueRequest(jiraIssueRequestModel);

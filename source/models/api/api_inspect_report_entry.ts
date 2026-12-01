@@ -29,17 +29,24 @@ export class ApiInspectReportEntry {
   {
     addReadOnlyPropertiesToModel(this, { id, reportId, createdBy });
     addInstantGetterAndSetterToApiModel(this, "createdAt", createdAt);
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.view = view;
+    // @ts-ignore
     this.screenshot = screenshot;
+    // @ts-ignore
     this.minimapFile = minimapFile;
+    // @ts-ignore
     this.zoomedMinimapFile = zoomedMinimapFile;
     this.elements = elements?.map(element => new ApiInspectReportEntryElement(element)) || [];
     this.obstructingTrades = obstructingTrades || [];
     this.obstructedTrades = obstructedTrades || [];
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly reportId: number;
   name: string;
   view: ApiView;

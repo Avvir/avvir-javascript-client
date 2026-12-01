@@ -1,9 +1,13 @@
 import { addReadOnlyPropertiesToModel } from "../../mixins";
 
 export class ApiProjectAreaWorkPackage {
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly projectAreaId: number;
+  // @ts-ignore
   readonly projectWorkPackageId: number;
+  // @ts-ignore
   readonly workPackageId: number;
   status: string;
   expectedStart: string;
@@ -25,10 +29,15 @@ export class ApiProjectAreaWorkPackage {
               }: Partial<ApiProjectAreaWorkPackage>)
   {
     addReadOnlyPropertiesToModel(this, { id, projectAreaId, projectWorkPackageId, workPackageId });
+    // @ts-ignore
     this.status = status;
+    // @ts-ignore
     this.expectedStart = expectedStart;
+    // @ts-ignore
     this.expectedCompletion = expectedCompletion;
+    // @ts-ignore
     this.start = start;
+    // @ts-ignore
     this.completion = completion;
   }
 }

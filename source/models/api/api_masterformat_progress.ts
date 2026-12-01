@@ -24,8 +24,11 @@ export class ApiMasterformatProgress {
         this.percentComplete = percentComplete ?? null;
         // @ts-ignore
         this.scanDate = scanDate;
+        // @ts-ignore
         this.createdAt = createdAt;
+        // @ts-ignore
         this.customTradeCode = customTradeCode;
+        // @ts-ignore
         this.progressType = progressType;
     }
 

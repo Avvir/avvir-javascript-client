@@ -53,12 +53,12 @@ export default class WebGatewayApi {
     return Http.get(url, user) as unknown as Promise<ApiInvitation>;
   }
 
-  static getPlannedElementsNewTsvUrl({projectId, floorId}: AssociationIds, fileName: string, user: User): string {
+  static getPlannedElementsNewTsvUrl({projectId, floorId}: AssociationIds, fileName: string, user: User): string | undefined {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/${fileName}_planned-building-elements-new.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
 
-  static getDeviationsReportTsvUrl({ projectId, floorId }: AssociationIds, fileName: string, user: User): string {
+  static getDeviationsReportTsvUrl({ projectId, floorId }: AssociationIds, fileName: string, user: User): string | undefined {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/${fileName}_deviation-report.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
@@ -66,12 +66,12 @@ export default class WebGatewayApi {
   /** @deprecated scan analysis tsv was removed when we removed the concept of scanned building elements */
   static getScanAnalysisUrl({ projectId, floorId, scanDatasetId }: AssociationIds,
                             fileName: string,
-                            user: User): string {
+                            user: User): string | undefined {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/scan-datasets/${scanDatasetId}/${fileName}_scan-analysis.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
 
-  static getUniformatSummaryTsvUrl({ projectId }: AssociationIds, projectName: string, user: User): string {
+  static getUniformatSummaryTsvUrl({ projectId }: AssociationIds, projectName: string, user: User): string | undefined {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/${buildFileName(projectName)}_uniformat-summary.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
@@ -79,7 +79,7 @@ export default class WebGatewayApi {
   static getScannedProjectMasterformatProgressUrl({ projectId }: AssociationIds,
                                                   fileName: string,
                                                   fileDate: string,
-                                                  user: User): string {
+                                                  user: User): string | undefined {
     const baseUrl = `${Http.baseUrl()}/projects/${projectId}/${fileName}_4d-progress_${fileDate}_2016.tsv`;
     return Http.addAuthToDownloadUrl(baseUrl, user);
   }
@@ -88,7 +88,7 @@ export default class WebGatewayApi {
     return Http.baseUrl();
   }
 
-  static addAuthToDownloadUrl(url: string, user: User): string {
+  static addAuthToDownloadUrl(url: string, user: User): string | undefined {
     return Http.addAuthToDownloadUrl(url, user);
   }
 

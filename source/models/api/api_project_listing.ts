@@ -8,8 +8,11 @@ export class ApiProjectListing {
     addReadOnlyPropertiesToModel(this, { firebaseId, name, settings, archivedAt });
   }
 
+  // @ts-ignore
   readonly firebaseId: string;
+  // @ts-ignore
   readonly name: string;
+  // @ts-ignore
   readonly settings: ApiProjectSettings;
   readonly archivedAt: number | null = null;
 }

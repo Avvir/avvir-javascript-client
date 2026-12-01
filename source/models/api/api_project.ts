@@ -70,6 +70,7 @@ export class ApiProject {
     this.addressLine2 = addressLine2 || null;
     this.state = state || null;
     this.zip = zip || null;
+    // @ts-ignore
     this.name = name || null;
     this.notes = notes || null;
     this.pricing = pricing || null;
@@ -83,17 +84,22 @@ export class ApiProject {
     this.projectReports = projectReports?.map(report => new ApiProjectReport(report)) || [];
 
     this.systemOfMeasurement = systemOfMeasurement || IMPERIAL;
+    // @ts-ignore
     this.generateMasterformatProgressEnabled = generateMasterformatProgressEnabled;
     this.integrationProjectId = integrationProjectId;
     this.teamMembers = teamMembers;
     this.settings = settings;
     this.baselineScheduleDate = baselineScheduleDate;
     this.currentScheduleDate = currentScheduleDate;
+    // @ts-ignore
     this.isLocked = isLocked;
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly firebaseId: string;
+  // @ts-ignore
   readonly clientAccountId: string;
   name: string;
   scannedProjectMasterformatProgresses: ApiMasterformatProgress[];

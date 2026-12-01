@@ -8,7 +8,7 @@ import type { AssociationIds } from "type_aliases";
 export function toCommentThreadUrl({ projectId, floorId, scanDatasetId, viewId, wbsCode }: AssociationIds) {
   let url = `${Http.baseUrl()}/projects/${projectId}/comments/threads`;
   if (floorId || scanDatasetId || viewId || wbsCode) {
-    const params = [];
+    const params: string[] = [];
     if (floorId) {
       params.push(`floorId=${floorId}`);
     }

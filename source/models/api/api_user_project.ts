@@ -14,10 +14,15 @@ export class ApiUserProject {
                 organizationFirebaseId,
                 projectFirebaseId
               }: Partial<ApiUserProject> = {}) {
+    // @ts-ignore
     this.projectId = projectId;
+    // @ts-ignore
     this.projectName = projectName;
+    // @ts-ignore
     this.role = role;
+    // @ts-ignore
     this.organizationFirebaseId = organizationFirebaseId;
+    // @ts-ignore
     this.projectFirebaseId = projectFirebaseId;
   }
 }

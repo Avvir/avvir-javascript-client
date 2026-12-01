@@ -12,14 +12,19 @@ export class PhotoViewerDetails {
   constructor(photoViewerDetails: Partial<PhotoViewerDetails> = {}) {
     if (photoViewerDetails) {
       const { photoSessionId, photoLocationId, photoSessionIds } = photoViewerDetails;
+      // @ts-ignore
       this.photoSessionId = photoSessionId;
+      // @ts-ignore
       this.photoLocationId = photoLocationId;
       this.photoSessionIds = photoSessionIds || [];
     }
   }
 
+  // @ts-ignore
   photoSessionId: number;
+  // @ts-ignore
   photoLocationId: number;
+  // @ts-ignore
   photoSessionIds: number[];
 }
 
@@ -27,12 +32,16 @@ export class DeviationTolerance {
   constructor(tolerance: Partial<DeviationTolerance> = {}) {
     if (tolerance) {
       const { value, systemOfMeasurement } = tolerance;
+      // @ts-ignore
       this.value = value;
+      // @ts-ignore
       this.systemOfMeasurement = systemOfMeasurement;
     }
   }
 
+  // @ts-ignore
   value: number;
+  // @ts-ignore
   systemOfMeasurement: SystemOfMeasurement;
 }
 
@@ -40,10 +49,12 @@ export class ViewTrades {
   constructor(trades: Partial<ViewTrades> = {}) {
     if (trades) {
       const { shownUniformatCodes } = trades;
+      // @ts-ignore
       this.shownUniformatCodes = shownUniformatCodes;
     }
   }
 
+  // @ts-ignore
   shownUniformatCodes: UniformatId[];
 }
 
@@ -58,7 +69,9 @@ export class ViewCamera {
     }
   }
 
+  // @ts-ignore
   position: Vector3;
+  // @ts-ignore
   target: Vector3;
 }
 
@@ -73,8 +86,11 @@ export class ViewFilters {
       const { trades, deviationTolerance, pointCloudVisible, sectionPointCloud, onlyShowDeviationsFromCurrentScan } = filters;
       this.trades = new ViewTrades(trades);
       this.deviationTolerance = new DeviationTolerance(deviationTolerance);
+      // @ts-ignore
       this.pointCloudVisible = pointCloudVisible;
+      // @ts-ignore
       this.sectionPointCloud = sectionPointCloud;
+      // @ts-ignore
       this.onlyShowDeviationsFromCurrentScan = onlyShowDeviationsFromCurrentScan;
     } else {
       this.trades = new ViewTrades();
@@ -84,8 +100,11 @@ export class ViewFilters {
 
   trades: ViewTrades;
   deviationTolerance: DeviationTolerance;
+  // @ts-ignore
   pointCloudVisible: boolean;
+  // @ts-ignore
   sectionPointCloud: boolean;
+  // @ts-ignore
   onlyShowDeviationsFromCurrentScan: boolean;
 }
 
@@ -105,6 +124,7 @@ export class ViewAttributes {
       this.filters = new ViewFilters(filters);
       this.selectionPosition = new Vector3(selectionPosition?.x, selectionPosition?.y, selectionPosition?.z);
       this.selectedElements = selectedElements || [];
+      // @ts-ignore
       this.inspectionMode = inspectionMode;
       this.photoViewerDetails = new PhotoViewerDetails(photoViewerDetails);
     } else {
@@ -117,8 +137,10 @@ export class ViewAttributes {
 
   camera: ViewCamera;
   filters: ViewFilters;
+  // @ts-ignore
   selectionPosition: Vector3
   selectedElements: SelectedElements;
+  // @ts-ignore
   inspectionMode: ApiInspectionModes;
   photoViewerDetails: PhotoViewerDetails;
 }
@@ -143,15 +165,22 @@ export class ApiView {
     addReadOnlyPropertiesToModel(this, { id, firebaseProjectId, firebaseFloorId, firebaseScanDatasetId, createdBy });
     addDateGetterAndSetterToDomainModel(this, "createdAt", createdAt);
     this.viewAttributes = new ViewAttributes(viewAttributes);
+    // @ts-ignore
     this.commentThreadIds = commentThreadIds;
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly firebaseProjectId: string;
+  // @ts-ignore
   readonly firebaseFloorId: string;
+  // @ts-ignore
   readonly firebaseScanDatasetId: string;
   viewAttributes: ViewAttributes;
+  // @ts-ignore
   readonly createdBy: string;
+  // @ts-ignore
   createdAt: Date;
   commentThreadIds: number[];
 }

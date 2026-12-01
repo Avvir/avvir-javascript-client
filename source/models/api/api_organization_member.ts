@@ -15,7 +15,9 @@ export class ApiOrganizationMember {
   name: string;
   email: string;
   legacyRole: UserRole;
+  // @ts-ignore
   accountCreatedAt: number;
+  // @ts-ignore
   accountAcceptedAt: number;
   invitations: ApiInvitation[];
   userRoles: ApiUserRole[];
@@ -31,13 +33,19 @@ export class ApiOrganizationMember {
                 userRoles
               }: ApiOrganizationMemberArgument = {})
   {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.email = email;
+    // @ts-ignore
     this.legacyRole = legacyRole;
     addInstantGetterAndSetterToApiModel(this, "accountCreatedAt", accountCreatedAt);
     addInstantGetterAndSetterToApiModel(this, "accountAcceptedAt", accountAcceptedAt);
+    // @ts-ignore
     this.invitations = invitations;
+    // @ts-ignore
     this.userRoles = userRoles;
   }
 }

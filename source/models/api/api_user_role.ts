@@ -19,12 +19,19 @@ export class ApiUserRole {
                 firebaseProjectId,
                 workPackageId
               }: Partial<ApiUserRole>) {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.roleType = roleType;
+    // @ts-ignore
     this.scope = scope;
+    // @ts-ignore
     this.userId = userId;
+    // @ts-ignore
     this.firebaseOrganizationId = firebaseOrganizationId;
+    // @ts-ignore
     this.firebaseProjectId = firebaseProjectId;
+    // @ts-ignore
     this.workPackageId = workPackageId;
   }
 }

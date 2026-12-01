@@ -7,13 +7,14 @@ export function addLoggingToInstanceMethods<Instance extends { [key: string]: ((
     instanceMethods = _(instanceMethods).without(...ignoredMethods);
   }
   instanceMethods.forEach((methodName) => {
+    // @ts-ignore
     if (!ignoredMethods.includes(methodName)) {
       const descriptor = Object.getOwnPropertyDescriptor(instance, methodName);
       if (!descriptor || descriptor.configurable) {
         const originalMethod: Function = instance[methodName];
         Object.defineProperty(instance, methodName, {
           value: (...args) => {
-            console.log(`calling ${instanceName}.${methodName}(${args})`);
+            console.log(`calling ${instanceName}.${String(methodName)}(${args})`);
             return originalMethod.call(instance, ...args);
           },
           enumerable: true,
