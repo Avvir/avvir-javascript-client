@@ -27,6 +27,9 @@ jobs:
     steps:
       - install-dependencies
       - run:
+          name: yarn rebuild
+          command: yarn rebuild
+      - run:
           name: Run Tests
           command: yarn test
 
