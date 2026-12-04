@@ -46,6 +46,14 @@ export default class ElementApi {
     return Http.patch(url, user, deviation) as unknown as Promise<void>;
   }
 
+  /** Sets the status of many deviations in one request; either every update is applied or none is. */
+  static updateDeviationStatuses({ projectId, floorId, scanDatasetId }: AssociationIds,
+                                  deviations: { globalId: string, status: DeviationStatus }[],
+                                  user: User): Promise<void> {
+    const url = `${Http.baseUrl()}/projects/${projectId}/floors/${floorId}/scan-datasets/${scanDatasetId}/deviation-statuses`;
+    return Http.patch(url, user, deviations.map(({ globalId, status }) => ({ globalId, status }))) as unknown as Promise<void>;
+  }
+
   /** @deprecated See getElementDetails */
   static getDetailedElement = ElementApi.getElementDetails;
 
