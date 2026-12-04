@@ -61,15 +61,8 @@
     "webpack-node-externals": "^2.5.2"
   },
   "dependencies": {
-    "crypto-browserify": "^3.12.0",
-    "extendable-error-class": "^0.1.2",
-    "jsonwebtoken": "^8.5.1",
-    "moment": "^2.29.1",
-    "node-fetch": "^2.6.1",
     "nyc": "^15.1.0",
-    "stream-browserify": "^3.0.0",
     "three": "0.110.0",
-    "underscore": "^1.12.0",
     "yarn": "^1.22.22"
   },
   "mocha": {
