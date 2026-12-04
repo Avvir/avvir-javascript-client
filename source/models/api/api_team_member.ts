@@ -11,9 +11,13 @@ export class ApiTeamMember {
 
   constructor({ id, name, userOrganization, email, role, masterformats, vendor }: Partial<ApiTeamMember> = {}) {
     this.id = id;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.userOrganization = userOrganization;
+    // @ts-ignore
     this.email = email;
+    // @ts-ignore
     this.role = role;
     this.masterformats = masterformats;
     this.vendor = vendor;

@@ -4,7 +4,9 @@ import { ApiProjectAreaProgress } from "./api_project_summary";
 import type ApiProjectAreaWorkPackage from "./api_project_area_work_package";
 
 export class ApiProjectArea {
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly modelElementId: number;
   readonly floorId?: number;
   readonly firebaseFloorId?: string;

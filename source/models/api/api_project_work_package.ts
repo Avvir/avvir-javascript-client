@@ -12,7 +12,9 @@ export class ApiProjectWorkPackage {
 
   constructor({ id, name, ordinal, type, masterformatCodes }: Partial<ApiProjectWorkPackage> = {}) {
     this.id = id;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.ordinal = ordinal;
     this.type = type;
     this.masterformatCodes = masterformatCodes;

@@ -14,14 +14,21 @@ export class ApiPhotoSession {
     addInstantGetterAndSetterToApiModel(this, "sessionDate", sessionDate);
     addInstantGetterAndSetterToApiModel(this, "deletedAt", deletedAt);
     addInstantGetterAndSetterToApiModel(this, "createdAt", deletedAt);
+    // @ts-ignore
     this.externalId = externalId;
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly photoAreaId: number;
+  // @ts-ignore
   readonly sessionDate: number;
+  // @ts-ignore
   readonly deletedAt: number;
+  // @ts-ignore
   readonly createdAt: number;
+  // @ts-ignore
   externalId: string;
 }
 

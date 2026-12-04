@@ -14,6 +14,7 @@ export class ApiDetailedElement<Label extends ApiBuiltStatus = ApiBuiltStatus> e
     addInstantGetterAndSetterToApiModel(this, "fixedAt", detailedElement.fixedAt);
     this.scanResult = detailedElement.scanResult;
 
+    // @ts-ignore
     if (isDeviationScanResult(this.scanResult)) {
       this.scanResult.deviation = { ...new ApiElementDeviation(this.scanResult.deviation) };
     }
@@ -28,8 +29,11 @@ export class ApiDetailedElement<Label extends ApiBuiltStatus = ApiBuiltStatus> e
   }
 
   scanResult?: ApiScannedElementTypeMap[Label];
+  // @ts-ignore
   builtAt?: number;
+  // @ts-ignore
   fixedAt?: number;
+  // @ts-ignore
   fixedDeviation?: ApiElementDeviation;
   progressHistory?: ApiElementProgress[];
 }

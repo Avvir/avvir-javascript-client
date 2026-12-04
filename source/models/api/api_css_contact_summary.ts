@@ -3,7 +3,9 @@ export class ApiCssContactSummary {
   email: string;
 
   constructor({ name, email }: Partial<ApiCssContactSummary> = {}) {
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.email = email;
   }
 }

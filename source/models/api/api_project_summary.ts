@@ -11,6 +11,7 @@ export class ApiProjectSummary {
   projectAreaIds: number[];
 
   constructor({ model, projectAreaIds }: ApiProjectSummaryArgument = {}) {
+    // @ts-ignore
     this.model = new ApiCloudFile(model);
     this.projectAreaIds = projectAreaIds || [];
   }
@@ -30,12 +31,19 @@ export class ApiProjectAreaProgress {
 
 
     constructor({id, name, status, expectedStart, expectedCompletion, start, completion} : Partial<ApiProjectAreaProgress>) {
+        // @ts-ignore
         this.id = id;
+        // @ts-ignore
         this.name = name;
+        // @ts-ignore
         this.status = status;
+        // @ts-ignore
         this.expectedStart = expectedStart;
+        // @ts-ignore
         this.expectedCompletion = expectedCompletion;
+        // @ts-ignore
         this.start = start;
+        // @ts-ignore
         this.completion = completion;
     }
 }

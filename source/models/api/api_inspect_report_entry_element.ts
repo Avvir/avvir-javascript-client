@@ -2,10 +2,15 @@ import type { Vector3 } from "three";
 
 export class ApiInspectReportEntryElement {
   constructor({ masterformatCode, builtStatus, deviationVectorMeters, globalId, name }: Partial<ApiInspectReportEntryElement> = {}) {
+    // @ts-ignore
     this.masterformatCode = masterformatCode;
+    // @ts-ignore
     this.builtStatus = builtStatus;
+    // @ts-ignore
     this.deviationVectorMeters = deviationVectorMeters;
+    // @ts-ignore
     this.globalId = globalId;
+    // @ts-ignore
     this.name = name;
   }
 

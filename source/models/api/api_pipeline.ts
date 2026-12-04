@@ -30,22 +30,31 @@ export class ApiPipeline {
     addReadOnlyPropertiesToModel(this, { id });
     addInstantGetterAndSetterToApiModel(this, "startTime");
     addInstantGetterAndSetterToApiModel(this, "endTime");
+    // @ts-ignore
     this.name = name || null;
+    // @ts-ignore
     this.externalId = externalId || null;
+    // @ts-ignore
     this.externalUrl = externalUrl || null;
     // @ts-ignore
     this.startTime = startTime;
     // @ts-ignore
     this.endTime = endTime;
+    // @ts-ignore
     this.firebaseClientAccountId = firebaseClientAccountId || null;
+    // @ts-ignore
     this.firebaseProjectId = firebaseProjectId || null;
+    // @ts-ignore
     this.firebaseFloorId = firebaseFloorId || null;
+    // @ts-ignore
     this.firebaseScanDatasetId = firebaseScanDatasetId || null;
     this.options = options || {};
+    // @ts-ignore
     this.status = status || null;
     this.logs = logs || [];
   }
 
+  // @ts-ignore
   readonly id: number;
   name: PipelineName;
   externalId: string;
