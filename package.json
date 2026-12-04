@@ -66,6 +66,7 @@
     "extendable-error-class": "^0.1.2",
     "jsonwebtoken": "^9.0.3",
     "moment": "^2.31.0",
+    "node-fetch": "^3.3.2",
     "stream-browserify": "^3.0.0",
     "three": "0.110.0",
     "underscore": "^1.13.8",
