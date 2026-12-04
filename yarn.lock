@@ -41,7 +41,7 @@
   resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-8.1.5.tgz#917a3dc2415bde29f62cc2a8254ad134107b02c4"
   integrity sha512-TxpR6ijt8re3zdg0iKFzL7IENTGVOc5x4/dMx7uZbOiOocycU4sFEZ4ZPo9LSq8gq3Wur3np1MyTqxeSa2gg4A==
 
-"@babel/core@^7.23.9":
+"@babel/core@^7", "@babel/core@^7.23.9":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/core/-/core-7.29.17.tgz#c3eacde50b2643d95e371085a28cb0223d74acf5"
   integrity sha512-dP4g0UpATLviwEEb46bBaeL5MyW3q7LwqGoaQJvjXGS8tdpxckLtDTI9FBwA5ioVHnYoR2nRqCf1BmlMwbZV5A==
@@ -61,29 +61,6 @@
     gensync "^1.0.0-beta.2"
     json5 "^2.2.3"
     semver "^6.3.1"
-
-"@babel/core@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.5.tgz#9f2bc7136e90ef61649ba8ce955ed1ede4ba4d5c"
-  integrity sha512-dBFtRw4siLWYIs59nSIwq8aCVjAADJa1Y/J26p1Wo5DOn0dZP946eXqHcqG3+vsHPF7qsJNLHBkRvzB9nOW23w==
-  dependencies:
-    "@babel/code-frame" "^8.1.5"
-    "@babel/generator" "^8.1.5"
-    "@babel/helper-compilation-targets" "^8.1.5"
-    "@babel/helpers" "^8.1.5"
-    "@babel/parser" "^8.1.5"
-    "@babel/template" "^8.1.5"
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-    "@types/convert-source-map" "^2.0.0"
-    "@types/gensync" "^1.0.5"
-    convert-source-map "^2.0.0"
-    empathic "^2.0.1"
-    gensync "^1.0.0-beta.2"
-    import-meta-resolve "^4.2.0"
-    json5 "^2.2.3"
-    obug "^3.0.0"
-    verkit "^0.5.0"
 
 "@babel/generator@^7.29.17":
   version "7.29.17"
@@ -354,14 +331,6 @@
   dependencies:
     "@babel/template" "^7.29.17"
     "@babel/types" "^7.29.17"
-
-"@babel/helpers@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-8.1.5.tgz#b098e21f40c1db4c611e4df842727befc403653b"
-  integrity sha512-5zrfe5e2MpzmB172667S2TvOPEaE7KNRcGv5JLeMnIU9EUyAWAX/7Jb4wEZhCCbTM058WkVCXiQRtyBxbVn+NA==
-  dependencies:
-    "@babel/template" "^8.1.5"
-    "@babel/types" "^8.1.5"
 
 "@babel/parser@^7.23.9", "@babel/parser@^7.29.17":
   version "7.29.17"
@@ -1179,11 +1148,6 @@
     "@types/deep-eql" "*"
     assertion-error "^2.0.1"
 
-"@types/convert-source-map@^2.0.0":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@types/convert-source-map/-/convert-source-map-2.0.3.tgz#e586c22ca4af2d670d47d32d7fe365d5c5558695"
-  integrity sha512-ag0BfJLZf6CQz8VIuRIEYQ5Ggwk/82uvTQf27RcpyDNbY0Vw49LIPqAxk5tqYfrCs9xDaIMvl4aj7ZopnYL8bA==
-
 "@types/deep-eql@*":
   version "4.0.2"
   resolved "https://registry.yarnpkg.com/@types/deep-eql/-/deep-eql-4.0.2.tgz#334311971d3a07121e7eb91b684a605e7eea9cbd"
@@ -1193,11 +1157,6 @@
   version "1.0.11"
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.11.tgz#34689679c1d4868100519b746d3f9d21d4a6954b"
   integrity sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==
-
-"@types/gensync@^1.0.5":
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/@types/gensync/-/gensync-1.0.5.tgz#1819eba537d036dcf4ec7e8c8f15fbfe938e99a0"
-  integrity sha512-MbsRCT7mTikHwKZ0X+LVUTLRrZZRLipTuXEO9qOYO+zmjMVk81axyClMROf6uoPD9MRVu46bx8zoR0Ad9q3NAg==
 
 "@types/glob-to-regexp@^0.4.4":
   version "0.4.4"
@@ -2345,11 +2304,6 @@ html-escaper@^2.0.0:
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/html-escaper/-/html-escaper-2.0.2.tgz#dfd60027da36a36dfcbe236262c00a5822681453"
   integrity sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg==
-
-import-meta-resolve@^4.2.0:
-  version "4.2.0"
-  resolved "https://registry.yarnpkg.com/import-meta-resolve/-/import-meta-resolve-4.2.0.tgz#08cb85b5bd37ecc8eb1e0f670dc2767002d43734"
-  integrity sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg==
 
 imurmurhash@^0.1.4:
   version "0.1.4"
