@@ -2,6 +2,6 @@
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
     "declaration": false,
-    "target": "es5"
+    "target": "esnext"
   }
 }
