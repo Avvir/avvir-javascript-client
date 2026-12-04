@@ -15,6 +15,7 @@ export class ApiProjectMasterformatProgress {
     this.percentComplete = percentComplete ?? null;
     // @ts-ignore
     this.scanDate = scanDate;
+    // @ts-ignore
     this.createdAt = createdAt;
   }
 

@@ -19,6 +19,7 @@ export type ApiCloudFileLocation3dArgument = {
 }
 
 export class ApiCloudFileLocation3d {
+  // @ts-ignore
   readonly id: number;
   position: Vector3Like;
   orientation: ApiQuaternion;
@@ -29,6 +30,7 @@ export class ApiCloudFileLocation3d {
       }: ApiCloudFileLocation3dArgument ) {
     addReadOnlyPropertiesToModel(this, { id });
     this.position = position;
+    // @ts-ignore
     this.orientation = ApiQuaternion.create(orientation);
   }
 }

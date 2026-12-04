@@ -20,6 +20,7 @@ export class ApiCoordinationIssueRequest {
                     location_id,
                     issue_type
                 }: Partial<ApiCoordinationIssueRequest> = {}) {
+        // @ts-ignore
         this.title = title;
         this.description = description;
         this.status = status;

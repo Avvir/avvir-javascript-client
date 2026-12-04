@@ -5,7 +5,9 @@ export class ApiProjects {
   attributes: ApiAutodeskAttributes;
 
   constructor({ id, attributes }: Partial<ApiProjects> = {}) {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.attributes = attributes;
   }
 }

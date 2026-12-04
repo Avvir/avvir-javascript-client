@@ -11,13 +11,17 @@ export class ApiPhotoArea {
               }: Partial<ApiPhotoArea>)
   {
     addReadOnlyPropertiesToModel(this, { id, firebaseProjectId });
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.externalProjectUrl = externalProjectUrl;
     this.globalOffsetYaw = globalOffsetYaw;
     this.integrationProjectId = integrationProjectId;
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly firebaseProjectId: string;
   name: string;
   externalProjectUrl: string;

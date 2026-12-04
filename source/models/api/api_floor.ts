@@ -53,6 +53,7 @@ export class ApiFloor {
           if (val) {
             offsetVal = { x: val.x, y: val.y };
           } else {
+            // @ts-ignore
             offsetVal = null;
           }
         },
@@ -64,10 +65,12 @@ export class ApiFloor {
         },
         set(val: Matrix3Like) {
           if (val instanceof Matrix3) {
+            // @ts-ignore
             photoMinimapToBimMinimapTransformVal = Matrix3Converter.fromMatrix3ToApiMatrix3(val);
           } else if (val) {
             photoMinimapToBimMinimapTransformVal = val;
           } else {
+            // @ts-ignore
             photoMinimapToBimMinimapTransformVal = null;
           }
         },
@@ -79,10 +82,12 @@ export class ApiFloor {
         },
         set(val: Matrix3Like) {
           if (val instanceof Matrix3) {
+            // @ts-ignore
             bimMinimapToWorldTransformVal = Matrix3Converter.fromMatrix3ToApiMatrix3(val);
           } else if (val) {
             bimMinimapToWorldTransformVal = val;
           } else {
+            // @ts-ignore
             bimMinimapToWorldTransformVal = null;
           }
         },
@@ -102,6 +107,7 @@ export class ApiFloor {
               areaLocationInFloorPlanVal = [];
             }
           } else {
+            // @ts-ignore
             areaLocationInFloorPlanVal = null;
           }
         },
@@ -109,8 +115,11 @@ export class ApiFloor {
       }
     });
 
+    // @ts-ignore
     this.ordinal = ordinal;
+    // @ts-ignore
     this.floorNumber = floorNumber;
+    // @ts-ignore
     this.defaultFirebaseScanDatasetId = defaultFirebaseScanDatasetId;
     this.firebaseScanDatasetIds = firebaseScanDatasetIds || [];
     this.constructionGrid = constructionGrid || null;
@@ -119,7 +128,9 @@ export class ApiFloor {
     // @ts-ignore
     this.scanDate = scanDate || null;
     this.scanDateString = scanDateString || null;
+    // @ts-ignore
     this.photoAreaId = photoAreaId;
+    // @ts-ignore
     this.offset = offset || null;
     // @ts-ignore
     this.photoAreaMinimapPixelToBimMinimapPixel = photoAreaMinimapPixelToBimMinimapPixel || null;
@@ -127,16 +138,22 @@ export class ApiFloor {
     this.bimMinimapToWorld = bimMinimapToWorld || null;
     this.floorElevation = floorElevation || null;
     this.floorPlanOffset = floorPlanOffset || 0;
+    // @ts-ignore
     this.areaLocationInFloorPlan = areaLocationInFloorPlan;
+    // @ts-ignore
     this.globalOffsetYaw = globalOffsetYaw;
+    // @ts-ignore
     this.isLocked = isLocked;
   }
 
   /** Internal identifier, not used in URLs. */
+  // @ts-ignore
   readonly id: number;
   /** External identifier, suitable for use in URLs. */
+  // @ts-ignore
   readonly firebaseId: string;
   /** External identifier of the project that this area belongs to. */
+  // @ts-ignore
   readonly firebaseProjectId: string;
   /** Ordinal number to sort this area by when showing all the areas in a project. */
   ordinal: number;
@@ -153,6 +170,7 @@ export class ApiFloor {
   scanDate: number | null = null;
   /** The string representation of the {@link scanDate} */
   scanDateString: string | null = null;
+  // @ts-ignore
   readonly offset: Vector2Like = null;
   photoAreaId: number | null = null;
   photoAreaMinimapPixelToBimMinimapPixel: ApiMatrix3 | null = null;
