@@ -370,6 +370,33 @@ describe("ElementApi", () => {
     });
   });
 
+  describe("::updateDeviationStatuses", () => {
+    beforeEach(() => {
+      fetchMock.patch(`${Http.baseUrl()}/projects/some-project-id/floors/some-floor-id/scan-datasets/some-scan-id/deviation-statuses`,
+        200);
+    });
+
+    it("sends every status in one call to the bulk deviation status endpoint", () => {
+      ElementApi.updateDeviationStatuses({
+        projectId: "some-project-id",
+        floorId: "some-floor-id",
+        scanDatasetId: "some-scan-id"
+      }, [{ globalId: "some-id", status: INCLUDED }, { globalId: "other-id", status: INCLUDED }], {
+        authType: GATEWAY_JWT,
+        gatewayUser: { idToken: "some-firebase.id.token", role: USER }
+      });
+
+      expect(fetchMock.calls().length).to.eq(1);
+      expect(fetchMock.lastCall()[0])
+        .to
+        .eq(`${Http.baseUrl()}/projects/some-project-id/floors/some-floor-id/scan-datasets/some-scan-id/deviation-statuses`);
+      expect(fetchMock.lastOptions().headers.Authorization).to.eq("Bearer some-firebase.id.token");
+      expect(fetchMock.lastOptions().body)
+        .to
+        .eq(`[{"globalId":"some-id","status":"INCLUDED"},{"globalId":"other-id","status":"INCLUDED"}]`);
+    });
+  });
+
   describe("::updateManyElements", () => {
     beforeEach(() => {
       fetchMock.patch(`${Http.baseUrl()}/projects/some-project-id/floors/some-floor-id/scan-datasets/some-scan-id/detailed-elements`,
