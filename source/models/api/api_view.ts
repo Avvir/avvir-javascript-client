@@ -48,14 +48,19 @@ export class DeviationTolerance {
 export class ViewTrades {
   constructor(trades: Partial<ViewTrades> = {}) {
     if (trades) {
-      const { shownUniformatCodes } = trades;
+      const { shownUniformatCodes, shownTradeCodes } = trades;
       // @ts-ignore
       this.shownUniformatCodes = shownUniformatCodes;
+      // @ts-ignore
+      this.shownTradeCodes = shownTradeCodes;
     }
   }
 
   // @ts-ignore
   shownUniformatCodes: UniformatId[];
+  /** Shown codes from the project's own trade list. Not set when the project has no trade list of its own. */
+  // @ts-ignore
+  shownTradeCodes: string[];
 }
 
 export type ViewCameraArgument = ModifyPartial<ViewCamera, { position: Vector3Like, target: Vector3Like }>
@@ -75,6 +80,8 @@ export class ViewCamera {
   target: Vector3;
 }
 
+export type ViewElementStatuses = { [status: string]: boolean };
+
 export type ViewFiltersArgument = ModifyPartial<ViewFilters, {
   trades: Partial<ViewTrades>,
   deviationTolerance: Partial<DeviationTolerance>
@@ -83,7 +90,7 @@ export type ViewFiltersArgument = ModifyPartial<ViewFilters, {
 export class ViewFilters {
   constructor(filters: ViewFiltersArgument = {}) {
     if (filters) {
-      const { trades, deviationTolerance, pointCloudVisible, sectionPointCloud, onlyShowDeviationsFromCurrentScan } = filters;
+      const { trades, deviationTolerance, pointCloudVisible, sectionPointCloud, onlyShowDeviationsFromCurrentScan, elementStatuses } = filters;
       this.trades = new ViewTrades(trades);
       this.deviationTolerance = new DeviationTolerance(deviationTolerance);
       // @ts-ignore
@@ -92,6 +99,8 @@ export class ViewFilters {
       this.sectionPointCloud = sectionPointCloud;
       // @ts-ignore
       this.onlyShowDeviationsFromCurrentScan = onlyShowDeviationsFromCurrentScan;
+      // @ts-ignore
+      this.elementStatuses = elementStatuses;
     } else {
       this.trades = new ViewTrades();
       this.deviationTolerance = new DeviationTolerance();
@@ -106,6 +115,9 @@ export class ViewFilters {
   sectionPointCloud: boolean;
   // @ts-ignore
   onlyShowDeviationsFromCurrentScan: boolean;
+  /** Status chip name to shown/hidden. Not set on views saved before the chips were kept. */
+  // @ts-ignore
+  elementStatuses: ViewElementStatuses;
 }
 
 export type SelectedElements = string[]
