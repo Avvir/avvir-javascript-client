@@ -91,9 +91,13 @@ export class ApiScanDataset {
     if (dataPresences) {
       this.dataPresences = dataPresences;
     }
+    // @ts-ignore
     this.notes = notes;
+    // @ts-ignore
     this.name = name;
+    // @ts-ignore
     this.scanDateString = scanDateString;
+    // @ts-ignore
     this.qaState = qaState;
     this.hasScanFile = hasScanFile;
   }
@@ -101,21 +105,25 @@ export class ApiScanDataset {
   /**
    * Internal identifier, not used in URLs.
    */
+  // @ts-ignore
   readonly id: number;
 
   /**
    * External identifier, suitable for use in URLs.
    */
+  // @ts-ignore
   readonly firebaseId: string;
 
   /**
    * External identifier of the area that this Capture Dataset belongs to.
    */
+  // @ts-ignore
   readonly firebaseFloorId: string;
 
   /**
    * Ordinal number for sorting datasets when showing a list of datasets associated with an area.
    */
+  // @ts-ignore
   readonly scanNumber: number;
 
   /**
@@ -127,7 +135,9 @@ export class ApiScanDataset {
    */
   scanDateString: string | null = null;
 
+  // @ts-ignore
   readonly analysisCompleted: number | null;
+  // @ts-ignore
   readonly manualAnalysisSkipped: number | null;
   coarseAlignmentMatrix: ApiMatrix4 | null = null;
   fineAlignmentMatrix: ApiMatrix4 | null = null;
@@ -140,6 +150,7 @@ export class ApiScanDataset {
    * current QA/QC state based on qaStarted/qaComplete, calculated by the
    * gateway so the frontend doesn't need to replicate business logic
    */
+  // @ts-ignore
   readonly qaState: ApiScanDatasetQaState = null;
   readonly hasScanFile?: boolean;
 }

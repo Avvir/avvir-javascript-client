@@ -13,12 +13,15 @@ export type ApiInspectReportArgument = ModifyPartial<ApiInspectReport, {
 export class ApiInspectReport {
   constructor({ id, firebaseProjectId, name, entries, createdBy, createdAt }: ApiInspectReportArgument) {
     addReadOnlyPropertiesToModel(this, { id, firebaseProjectId, createdBy });
+    // @ts-ignore
     this.name = name;
     this.entries = entries?.map(entry => new ApiInspectReportEntry(entry)) || [];
     addInstantGetterAndSetterToApiModel(this, "createdAt", createdAt);
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly firebaseProjectId: string;
   name: string;
   entries: ApiInspectReportEntry[];

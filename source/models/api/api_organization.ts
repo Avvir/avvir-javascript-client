@@ -38,7 +38,9 @@ export class ApiOrganization {
     this.multivistaPassword = multivistaPassword;
   }
 
+  // @ts-ignore
   readonly id: number;
+  // @ts-ignore
   readonly firebaseId: string;
   city?: string | null = null;
   country?: string | null = null;

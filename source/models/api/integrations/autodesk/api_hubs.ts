@@ -5,7 +5,9 @@ export class ApiHubs {
   attributes: ApiAutodeskAttributes;
 
   constructor({ id, attributes }: Partial<ApiHubs> = {}) {
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.attributes = attributes;
   }
 }

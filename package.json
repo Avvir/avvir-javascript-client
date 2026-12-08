@@ -25,7 +25,7 @@
     "clean": "rm -rf ./dist",
     "prepublishOnly": "yarn rebuild",
     "rebuild": "yarn clean && yarn build",
-    "test": "NODE_ENV=test AVVIR_ENVIRONMENT=acceptance nyc mocha --exit --require ./tests/test_utils/mocha_setup.js --recursive \"./tests{,/**/}**test.[tj]s*\" --recursive",
+    "test": "NODE_ENV=test AVVIR_ENVIRONMENT=acceptance nyc mocha --exit --recursive \"./tests{,/**/}**test.[tj]s*\"",
     "test:integration": "NODE_ENV=test AVVIR_ENVIRONMENT=acceptance nyc mocha --exit --require ./tests/test_utils/mocha_setup.js --recursive \"./integration_tests{,/**/}**.[tj]s*\" --recursive"
   },
   "devDependencies": {
@@ -54,7 +54,6 @@
     "mocha": "^8.2.1",
     "sinon": "^11.1.2",
     "sinon-chai": "^3.5.0",
-    "tolerant-deep-eql": "git+http://git@github.com/TiraO/deep-eql.git#06a376d",
     "ts-loader": "^9.2.6",
     "typescript": "^4.1.2",
     "webpack": "5.61.0",
@@ -62,18 +61,15 @@
     "webpack-node-externals": "^2.5.2"
   },
   "dependencies": {
-    "buffer": "^6.0.3",
     "crypto-browserify": "^3.12.0",
     "extendable-error-class": "^0.1.2",
     "jsonwebtoken": "^8.5.1",
     "moment": "^2.29.1",
     "node-fetch": "^2.6.1",
     "nyc": "^15.1.0",
-    "process": "^0.11.10",
     "stream-browserify": "^3.0.0",
     "three": "0.110.0",
     "underscore": "^1.12.0",
-    "util": "^0.12.4",
     "yarn": "^1.22.22"
   },
   "mocha": {

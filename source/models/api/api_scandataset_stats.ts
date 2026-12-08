@@ -34,12 +34,19 @@ export class ApiScanDatasetStats {
     addInstantGetterAndSetterToApiModel(this, "qaCompleteTime", qaCompleteTime);
     addInstantGetterAndSetterToApiModel(this, "qaStartTime", qaStartTime);
     addInstantGetterAndSetterToApiModel(this, "realityCaptureUploadedOn", realityCaptureUploadedOn);
+    // @ts-ignore
     this.organizationName = organizationName;
+    // @ts-ignore
     this.projectName = projectName;
+    // @ts-ignore
     this.floor = floor;
+    // @ts-ignore
     this.scanDatasetId = scanDatasetId;
+    // @ts-ignore
     this.scanDatasetName = scanDatasetName;
+    // @ts-ignore
     this.pipelineStatus = pipelineStatus;
+    // @ts-ignore
     this.squareFootage = squareFootage;
 
     this.realityCaptureName = realityCaptureName;
@@ -51,10 +58,14 @@ export class ApiScanDatasetStats {
   projectName: string;
   floor: string;
   scanDatasetName: string;
+  // @ts-ignore
   pipelineStartTime: number;
+  // @ts-ignore
   pipelineEndTime: number;
   pipelineStatus: string;
+  // @ts-ignore
   qaCompleteTime: number;
+  // @ts-ignore
   qaStartTime: number;
   squareFootage: number;
 

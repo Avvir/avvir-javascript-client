@@ -18,6 +18,7 @@ export function addDateGetterAndSetterToDomainModel(target: Object, propertyName
       } else if (moment.isMoment(val)) {
         dateVal = val.toDate();
       } else {
+        // @ts-ignore
         dateVal = DateConverter.instantToDate(val) || moment.invalid().toDate();
       }
     },

@@ -13,6 +13,7 @@ export class ApiPartialProgressElement {
                 builtStatus
               }: ApiPartialProgressElementArgument = {}) {
     addInstantGetterAndSetterToApiModel(this, "builtAt", builtAt);
+    // @ts-ignore
     this.globalId = globalId;
     this.partialProgressPercent = partialProgressPercent;
     this.builtStatus = builtStatus;

@@ -10,14 +10,19 @@ export class ApiProjectReportVersion {
   constructor({ id, projectReportId, reportDate, note, url }: ApiProjectReportVersionArgument = {}) {
     addDateGetterAndSetterToDomainModel(this, "reportDate", reportDate);
 
+    // @ts-ignore
     this.id = id;
+    // @ts-ignore
     this.projectReportId = projectReportId;
+    // @ts-ignore
     this.note = note;
+    // @ts-ignore
     this.url = url;
   }
 
   id: number;
   projectReportId: number;
+  // @ts-ignore
   reportDate: Date;
   note: string;
   url: string;

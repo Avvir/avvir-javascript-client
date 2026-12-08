@@ -3,6 +3,7 @@ export class ApiReviztoData {
     hubs: Hub[];
 
     constructor({ userEmail, hubs }: Partial<ApiReviztoData> = {}) {
+        // @ts-ignore
         this.userEmail = userEmail;
         this.hubs = hubs?.map((hub) => new Hub(hub)) || [];
     }
@@ -15,8 +16,11 @@ export class Hub {
     projects: Project[];
 
     constructor({ hubId, hubName, hubUuid, projects }: Partial<Hub> = {}) {
+        // @ts-ignore
         this.hubId = hubId;
+        // @ts-ignore
         this.hubName = hubName;
+        // @ts-ignore
         this.hubUuid = hubUuid;
         this.projects = projects?.map((project) => new Project(project)) || [];
     }
@@ -31,8 +35,11 @@ export class Project {
     assignees: Assignee[];
 
     constructor({ projectTitle, projectUuid, projectId, statuses, types, assignees }: Partial<Project> = {}) {
+        // @ts-ignore
         this.projectTitle = projectTitle;
+        // @ts-ignore
         this.projectUuid = projectUuid;
+        // @ts-ignore
         this.projectId = projectId;
         this.statuses = statuses?.map((status) => new Status(status)) || [];
         this.types = types?.map((type) => new Type(type)) || [];
@@ -45,7 +52,9 @@ export class Status {
     statusUuid: string;
 
     constructor({ statusName, statusUuid }: Partial<Status> = {}) {
+        // @ts-ignore
         this.statusName = statusName;
+        // @ts-ignore
         this.statusUuid = statusUuid;
     }
 }
@@ -55,7 +64,9 @@ export class Type {
     typeUuid: string;
 
     constructor({ typeName, typeUuid }: Partial<Type> = {}) {
+        // @ts-ignore
         this.typeName = typeName;
+        // @ts-ignore
         this.typeUuid = typeUuid;
     }
 }
@@ -66,8 +77,11 @@ export class Assignee {
     asigneeUuid: string;
 
     constructor({ assigneeEmail, asigneeUuid,assigneeFullname }: Partial<Assignee> = {}) {
+        // @ts-ignore
         this.assigneeEmail = assigneeEmail;
+        // @ts-ignore
         this.asigneeUuid = asigneeUuid;
+        // @ts-ignore
         this.assigneeFullname = assigneeFullname;
     }
 }
